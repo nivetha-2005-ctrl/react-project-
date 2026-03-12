@@ -1,0 +1,40 @@
+.about{
+width: 100%;
+margin: 3rem 0;
+display:flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap;
+height: 100%;
+gap: 100px;
+}
+.about .right{
+    text-align: center;
+    margin: auto;
+    padding: 1rem;
+    max-width: 350px;
+}
+.about .right p{
+    margin: 1.2rem 0;
+}
+.left .img-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+   
+}
+.left img{
+    max-width: 100%;
+   height: 300px;
+    border-radius: 60%;
+    box-shadow: 
+    0 0 10px white;
+}
+button{
+    background:goldenrod;
+  box-shadow: 0 0 15px white;
+}
+h1{
+      text-shadow: 0 0 20px white;
+}

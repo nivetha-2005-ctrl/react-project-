@@ -1,0 +1,38 @@
+.swiper-container {
+  width: 50%;
+  padding: 6rem 1rem;
+
+}
+.swiper {
+  max-width: 1140px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-gap: 30px;
+  text-align: center;
+}
+.swipe-wrapper {
+  border: solid 2px rgb(12, 12, 12);
+  padding: 40px;
+  background:white;
+  border-radius: 40px;
+  box-shadow: 0 0 10px burlywood;
+    transition: 0.3s;
+}
+.swipe-wrapper:hover{ 
+      transform: scale(1.1)
+}
+.swiper-container p{
+  color: black;
+  font-weight: 800;
+}
+.swiper-container img {
+  width: 150px;
+  height: 200px;
+}
+@media screen and (max-width: 740px) {
+  .swiper {
+    max-width: 40%;
+    grid-template-columns: 1fr;
+  }
+}

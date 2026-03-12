@@ -1,0 +1,26 @@
+.hero-img1{
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    background-color:darkslategray;
+}
+.heading{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero-img1 h1 {
+font-size: 2.4rem;
+}
+.hero-img1 p {
+font-size: 1.4rem;
+text-align: center;
+}
+@media screen and (max-width:640px) {
+    .hero-img1 h1 {
+font-size: 2rem;
+}
+}
